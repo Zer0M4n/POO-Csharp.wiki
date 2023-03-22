@@ -1,7 +1,5 @@
-# Welcome to the OOP--POO- wiki!= Bienvenidos a programación orientada a objetos
+#BIENVENIDOS A UN PEQUEÑO CURSO DE POO
+ 
 
-## aquí subiere proyectos pequeños , algunos grandes sobre la programación orientada a objetos y si le gusta mi trabajo pueden compartir la pagina
-
-_## here I will upload small projects, some big ones about object-oriented programming and if you like my work you can share the page_
-
+Aqui subire material de estudio sobre programacion orientada a objetos
 
